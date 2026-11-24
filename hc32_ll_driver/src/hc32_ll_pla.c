@@ -140,6 +140,7 @@
  */
 int32_t PLA_DeInit(CM_PLA_TypeDef *PLAx)
 {
+    (void)PLAx;
     int32_t i32Ret = LL_OK;
     __IO uint32_t u32TimeOut = 0U;
 

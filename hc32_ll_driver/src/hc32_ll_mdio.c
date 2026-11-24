@@ -136,6 +136,7 @@
  */
 int32_t MDIO_DeInit(CM_MDIO_TypeDef *MDIOx)
 {
+    (void)MDIOx;
     int32_t i32Ret = LL_OK;
     __IO uint32_t u32TimeOut = 0U;
 
