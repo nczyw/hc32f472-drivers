@@ -37,7 +37,7 @@
 ;  <o> Stack Size (in Bytes) <0x0-0xFFFFFFFF:8>
 ;</h>
 */
-                .equ        Stack_Size, 0x00002000
+                .equ        Stack_Size, 0x00000400
 
                 .section    .stack
                 .align      3
@@ -55,7 +55,7 @@ __StackTop:
 ;  <o> Heap Size (in Bytes) <0x0-0xFFFFFFFF:8>
 ;</h>
 */
-                .equ        Heap_Size, 0x00002000
+                .equ        Heap_Size, 0x00000000
 
                 .if         Heap_Size != 0                     /* Heap is provided */
                 .section    .heap
